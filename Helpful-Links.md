@@ -23,3 +23,5 @@ https://github.com/surikov/webaudiofont
 https://nexus-js.github.io/ui/
   
 # How-to
+- similar project...
+https://github.com/mithunder916/browser_DAW
