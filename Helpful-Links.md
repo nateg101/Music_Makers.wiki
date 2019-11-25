@@ -15,8 +15,11 @@ https://github.com/mudcube/MIDI.js/
 https://github.com/charlieroberts/gibber.audio.lib
 - Web Audio API
 https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API
-
+- some sample thing?
+https://github.com/surikov/webaudiofont
+  
 # Visuals
 - Nexus UI
 https://nexus-js.github.io/ui/
   
+# How-to
