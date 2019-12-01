@@ -9,4 +9,4 @@ Production Site: https://synesthesia-beatz.herokuapp.com/
 ## React-NexusUI
 ### [Changes made to react-nexusui](https://github.com/nateg101/Music_Makers/wiki/Changes-to-react-nexus-ui)
 ## NexusUI
-### [changes made to nexusui](https://github.com/nateg101/Music_Makers/wiki/Changes-to-NexusUi)
+### [Changes made to nexusui](https://github.com/nateg101/Music_Makers/wiki/Changes-to-NexusUi)
