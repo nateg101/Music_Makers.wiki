@@ -1,4 +1,3 @@
-# Unit Testing in Jest
 The issue with running tests in Jest was the lack of a window.AudioContext for Nexus to hook into, so this had to be mocked.  
 Enzyme is used to allow us to shallow mount (i.e. without child components) React components for unit testing
 ## Mock File
