@@ -11,4 +11,4 @@ Production Site: https://synesthesia-beatz.herokuapp.com/
 ## NexusUI
 - [Changes made to nexusui](https://github.com/nateg101/Music_Makers/wiki/Changes-to-NexusUi)
 ## Testing
-- [Unit testing with Jest and Enzyme](https://github.com/nateg101/Music_Makers/wiki/Unit-Testing-in-Jest)
+- [Unit testing with Jest and Enzyme](https://github.com/nateg101/Music_Makers/wiki/Unit-Testing-in-Jest-with-Enzyme)
