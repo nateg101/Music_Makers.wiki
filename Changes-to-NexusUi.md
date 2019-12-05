@@ -1,6 +1,6 @@
 # Nexus UI
 We wanted to be able to have a different colour for every note in an octave to make the interface intuitive. Our first solution to this was to have a sequencer for every note, but this performed poorly. You can find the updated module [here](https://github.com/kevindhanna/nexus-ui)
-## Changes
+## Display Changes
 We were able to alter the NexusUI module to use up to 7 colours for every sequencer by changing the following code:
 ### Sequencer
 ``` javascript
@@ -72,4 +72,7 @@ render: {
   }
 }
 ```
-
+## Timing Changes
+We had an issue with synchronising the 7+ sequencers on the page at any time, so came up with a solution by minimally editing the Nexus Sequencer to use a Nexus.Interval that is created as a property of the window:
+``` javascript
+```
