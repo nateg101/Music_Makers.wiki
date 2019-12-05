@@ -76,4 +76,26 @@ render: {
 We had an issue with synchronising the 7+ sequencers on the page at any time, so came up with a solution by minimally editing the Nexus Sequencer to use a Nexus.Interval that is created as a property of the window:
 ### Sequencer
 ``` javascript
+// NexusUI.js line 4819
+if(!window.NexusInterval) {
+  window.NexusInterval = new Nexus.Interval(200, function () {}, false);
+} 
+
+this.interval = window.NexusInterval
+this.interval.events.push(this.next.bind(this))
+```
+This stores the 'next' function that advances teh sequencer in an array on teh Interval, which is stored on the window.
+### Interval
+Then we edited the Interval to use this new advance method on every tick:  
+``` javascript
+// in NexusUI.js, line 9339
+// this _event function is called at every tick
+_event: {
+  value: function _event(e) {
+    this.events.forEach((event)=>{
+      event(e)
+    })
+    this.index++;
+  }
+},
 ```
