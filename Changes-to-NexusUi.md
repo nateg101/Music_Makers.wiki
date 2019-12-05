@@ -74,5 +74,6 @@ render: {
 ```
 ## Timing Changes
 We had an issue with synchronising the 7+ sequencers on the page at any time, so came up with a solution by minimally editing the Nexus Sequencer to use a Nexus.Interval that is created as a property of the window:
+### Sequencer
 ``` javascript
 ```
